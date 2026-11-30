@@ -1,6 +1,6 @@
 ## Hi, Welcome to Max Github!
 
-## 💻 Some of my Repositories and Projects                                                                                                        
+# 💻 Some of my Repositories and Projects                                                                                                        
 - **Intelligent Bus Parking Monitoring System (IBPMS) 🚌⌖** — Private repo that can be consulted on request (computer vision internship project). **Keywords**: YOLO, Python, Object Detection, Object Tracking, Image Dataset Manual Annotation, Fine-Tuning,                                               SQL
 - **Audio Spectrum Analyzer 🎙️** — audio signal processing using Arduino UNO with ATmega328P MCU (group project). **Keywords**: Arduino, C/C++,
   ADC, I2C, FFT, Hardware, Audio Processing.
