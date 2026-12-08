@@ -2,7 +2,7 @@
 
 ### 💻 Some of my Repositories and Projects                                                                                                        
 - **Intelligent Bus Parking Monitoring System (IBPMS) 🚌⌖** — Private repository that can be consulted on request (computer vision internship project). **Keywords**: YOLO, Python, Object Detection, Object Tracking, Image Dataset Manual Annotation, Fine-Tuning,                                               SQL
-- **Audio Spectrum Analyzer 🎙️** — audio signal processing using Arduino UNO with ATmega328P MCU (group project). **Keywords**: Arduino, C/C++,
+- **Audio Spectrum Analyzer 🎙️** (Group Project) — audio signal processing using Arduino UNO with ATmega328P MCU (group project). **Keywords**: Arduino, C/C++,
   ADC, I2C, FFT, Hardware, Audio Processing.
   
 - **C++ Coding-Contest Algorithms </>** — Implemented efficient C++ solutions for lab challenges, integrating multiple data structures (RB-Trees, Heaps, Graphs, Hash Tables) and algorithms using OOP principles and efficient memory management. - https://github.com/MassimoBelfioreCode/Coding-Contest-Algorithms-
