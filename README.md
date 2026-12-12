@@ -7,7 +7,7 @@
   
 - **C++ Coding-Contest Algorithms </>** — Implemented efficient C++ solutions for lab challenges, integrating multiple data structures (RB-Trees, Heaps, Graphs, Hash Tables) and algorithms using OOP principles and efficient memory management. - https://github.com/MassimoBelfioreCode/Coding-Contest-Algorithms-
 - **C++ Data Structures Collection </>** — custom implementations of lists, queues, and trees in C++ programming language. "https://github.com/programmazione2-DMI/a-l-progetto-3-gruppo-2-MassimoBelfioreCode"
-- **AutoGen 0.2 Seminar 🪄** — technical presentation on Microsoft Autogen v0.2, an LLM multi-agent framework. **Keywords**: Python, AG2 
+- **AutoGen 0.2 Seminar 🪄** — technical presentation on Microsoft Autogen v0.2. **Keywords**: Python, AG2, Multi-Agent Systems (MAS)
 - **owwc-hub** — An MVC web application for managing eSports competitions using web technologies. **Keywords**: Laravel, PHP, MYSQL, HTML,
   CSS
   
